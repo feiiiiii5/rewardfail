@@ -111,3 +111,14 @@ The author confirmed: manuscript CC BY 4.0; Apache-2.0 for the original code, re
 categories cs.SE (primary) and cs.LG (cross-list). The appendix licence sentence now names the audit code; PDF and
 arXiv package rebuilt (SHA-256 `6bccf07b…`). `SUBMISSION_CHECKLIST.md` records the confirmations. The author has
 instructed that the paper is **not** to be posted to arXiv yet.
+
+## Bibliography punctuation synchronization (13 November 2026)
+
+The shipped `main.bbl` and arXiv source archive now include the author's existing
+punctuation correction in references [11]–[13]: the extra period following
+`n.d.` with a year suffix was removed. `main.tex`, `refs.bib`, research results,
+and the 3 November compiled PDF are unchanged. The PDF has not been rebuilt
+for this punctuation-only synchronization. The archive contains exactly
+`main.tex`, `main.bbl`, and `refs.bib`, byte-identical to the corresponding
+files in `paper/`. Re-running BibTeX can regenerate the original punctuation;
+compile with the shipped `.bbl` to retain this correction.

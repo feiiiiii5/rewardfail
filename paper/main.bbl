@@ -91,7 +91,7 @@ Miaobo Hu, Shuhao Hu, Xiaobo Guo, Xin Wang, et~al.
 \bibitem[{Hugging Face}(n.d.{\natexlab{a}})]{mathverify}
 {Hugging Face}.
 \newblock {Math-Verify}.
-\newblock \url{https://github.com/huggingface/Math-Verify}, n.d.{\natexlab{a}}.
+\newblock \url{https://github.com/huggingface/Math-Verify}, n.d.{\natexlab{a}}
 \newblock Version 0.9.0, identical to commit
   ba3d3aaff23b3f4cac7a14672b4f6e293d97c98b.
 
@@ -99,14 +99,14 @@ Miaobo Hu, Shuhao Hu, Xiaobo Guo, Xin Wang, et~al.
 {Hugging Face}.
 \newblock {OpenR1-Math-220k}.
 \newblock \url{https://huggingface.co/datasets/open-r1/OpenR1-Math-220k},
-  n.d.{\natexlab{b}}.
+  n.d.{\natexlab{b}}
 \newblock Configuration default, revision
   e4e141ec9dea9f8326f4d347be56105859b2bd68; Apache-2.0.
 
 \bibitem[{Hugging Face}(n.d.{\natexlab{c}})]{trl}
 {Hugging Face}.
 \newblock {TRL}: Transformer reinforcement learning.
-\newblock \url{https://github.com/huggingface/trl}, n.d.{\natexlab{c}}.
+\newblock \url{https://github.com/huggingface/trl}, n.d.{\natexlab{c}}
 \newblock Commit bbf50f4db3f212df0a1635a56a407d05579d385e.
 
 \bibitem[{keepkeen}(2026)]{verl7151}
