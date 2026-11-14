@@ -11,11 +11,7 @@ LaTeX source also in [`paper/main.tex`](paper/main.tex)) ·
 [reviewer guide](paper/REVIEWER_GUIDE.md) ·
 [companion materials](rewardfail-companion.zip)
 
-This is a publicly available research manuscript. It has not been peer reviewed
-and has not been posted to arXiv; [`paper/SUBMISSION_CHECKLIST.md`](paper/SUBMISSION_CHECKLIST.md)
-records the author's confirmations (licences, authorship, categories). Posting is not yet authorised. The companion
-archive contains code and evidence for inspection; it does not contain model weights,
-upstream datasets or the complete original raw-log archive.
+**Manuscript status (14 November 2026):** Available on GitHub; arXiv submission on hold. The [submission checklist](https://github.com/feiiiiii5/rewardfail/blob/main/paper/SUBMISSION_CHECKLIST.md) records the pre-submission checks. The companion archive contains code and supporting evidence; upstream datasets and the complete original raw logs are obtained separately.
 
 **Historical versions (kept unchanged, superseded):** [`paper.pdf`](paper.pdf) is the
 manuscript revised 12 October 2026 that this repository first published; earlier
@@ -47,11 +43,7 @@ Its contribution is the specific wrapper-to-consumer failure trace and the
 paired corpus and timeout/recovery measurements. The local aggregation
 prototype supplies 21 regression fixtures, not a new repair algorithm.
 
-A pre-declared replay covers 93,733 stored mathematical responses. Longer
-checking limits recover one zero-to-one verdict and leave 18 responses
-undecided. A separate extension covers all 193,767 stored answers. Matched
-shared-pool tests and a fixed-source comparison distinguish the behavior of
-wrappers and execution settings.
+A pre-declared replay covers 93,733 stored mathematical responses. Longer checking limits recover one zero-to-one verdict. The historical corrected report records 18 unresolved responses; the available event records do not reconstruct that correction. A separate extension covers all 193,767 stored answers. Matched shared-pool tests and a fixed-source comparison distinguish the behavior of wrappers and execution settings.
 
 These results are conditional on the fixed corpora and declared protocols.
 Longer checking is not mathematical ground truth. Controlled failure injections
@@ -74,11 +66,7 @@ selected event traces, synthetic checks, exact upstream source revisions and a
 file manifest. Its README explains which records are included and which are
 omitted.
 
-Replaying the measurements requires the documented dependencies, upstream
-sources and separately obtained datasets. The measured environment was macOS
-arm64 with CPython 3.12.8. A fresh installation and Linux have not been
-experimentally validated. Follow the archive's instructions in a fresh environment;
-do not overwrite retained original records or an existing measurement environment.
+The historical corpus replay ran on macOS arm64 with CPython 3.12.8. Subsequent Linux x86-64 checks reproduced the 13-case Ray test matrix and the labelled-answer replay; see [the validation record](https://github.com/feiiiiii5/rewardfail/blob/main/paper/VALIDATION_FINAL_2026-11-03.md). The full historical corpus was not re-scored on Linux. Replaying the measurements requires the documented dependencies, upstream sources and separately obtained datasets.
 
 ## Public evidence clarification (3 November 2026)
 
