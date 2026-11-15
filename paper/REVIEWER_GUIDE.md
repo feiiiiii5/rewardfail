@@ -89,5 +89,5 @@ fixed-sample simulation, not a training result or a natural failure rate; `u = 1
 ## Release state
 
 The reviewed state is merged into `main`. Review the current PDF (`paper/rewardfail-preprint-2026-11-03.pdf`), not the
-historical root `paper.pdf`. Analysis code and results: commit `da00bd6` (unchanged afterwards). Author input archive:
+[historical root `paper.pdf`](https://github.com/feiiiiii5/rewardfail/blob/efc084a575cc1363a7376e2c744f66d77984f8fb/paper.pdf). Analysis code and results: commit `da00bd6` (unchanged afterwards). Author input archive:
 commit `e29d296` on `author-inputs-20261103`, not merged. `u = 18` is a report value, not rebuilt from raw events.

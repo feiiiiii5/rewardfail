@@ -13,10 +13,12 @@ LaTeX source also in [`paper/main.tex`](paper/main.tex)) ·
 
 **Manuscript status (14 November 2026):** Available on GitHub; arXiv submission on hold. The [submission checklist](https://github.com/feiiiiii5/rewardfail/blob/main/paper/SUBMISSION_CHECKLIST.md) records the pre-submission checks. The companion archive contains code and supporting evidence; upstream datasets and the complete original raw logs are obtained separately.
 
-**Historical versions (kept unchanged, superseded):** [`paper.pdf`](paper.pdf) is the
-manuscript revised 12 October 2026 that this repository first published; earlier
-3 November drafts are in [`paper/superseded/`](paper/superseded/) and
-[`paper/reconstruction-from-pdf/`](paper/reconstruction-from-pdf/). Cite or review the current version above.
+**Historical versions:** The [12 October manuscript](https://github.com/feiiiiii5/rewardfail/blob/efc084a575cc1363a7376e2c744f66d77984f8fb/paper.pdf),
+[intermediate 3 November PDFs](https://github.com/feiiiiii5/rewardfail/tree/efc084a575cc1363a7376e2c744f66d77984f8fb/paper/superseded/), and
+[earlier reconstruction from the PDF](https://github.com/feiiiiii5/rewardfail/tree/efc084a575cc1363a7376e2c744f66d77984f8fb/paper/reconstruction-from-pdf/)
+remain available at their fixed historical commit. The current tree keeps the
+author's source and the 23-page version linked above; experiment records and
+superseded audit results remain available for tracing corrections.
 
 **Reproduction snapshot.** The analysis code, result files and number checker used for the
 current manuscript are at commit
@@ -88,7 +90,8 @@ fresh-machine replication has been added.
 
 ## Evidence audit and revision (3 November 2026)
 
-The audit adds, without changing the historical `paper.pdf` or the companion archive:
+The 3 November audit added the following material without changing the then-current
+historical PDF or companion archive:
 
 - [`audit/EVIDENCE_MAP.md`](audit/EVIDENCE_MAP.md): claim-to-evidence table and every check run.
 - [`audit/GAPS.md`](audit/GAPS.md): what still cannot be verified and the smallest input that would close each gap.
@@ -98,7 +101,7 @@ The audit adds, without changing the historical `paper.pdf` or the companion arc
 - [`audit/experiments/e3_linux/`](audit/experiments/e3_linux/): a new, pre-specified Linux replay of the labelled answer set.
 - [`paper/`](paper/): the author's original LaTeX source, revised ([`paper/CHANGES.md`](paper/CHANGES.md)),
   with build notes, the compiled preprint and the arXiv source package; an earlier editable
-  reconstruction from the public PDF is kept in `paper/reconstruction-from-pdf/`.
+  reconstruction from the public PDF is preserved in [history](https://github.com/feiiiiii5/rewardfail/tree/efc084a575cc1363a7376e2c744f66d77984f8fb/paper/reconstruction-from-pdf/).
 - [`audit/experiments/offline_policy/`](audit/experiments/offline_policy/): the offline handling-policy
   comparison of §8.2 (synthetic failures on 72 human-labelled groups; a mechanism analysis, not a
   training result or a natural failure rate).
@@ -128,9 +131,8 @@ analysis were supplied by the cited dataset authors.
   CSV); see [`audit/LICENSING_PLAN.md`](audit/LICENSING_PLAN.md).
 - Third-party sources and datasets retain their own licences and notices.
 
-SHA-256 of the distributed files (historical `paper.pdf` and companion archive):
+SHA-256 of the companion archive (unchanged by the directory cleanup):
 
 ```text
-8efbb3471d23a8b5396bc1605fb5cf29d4769ee6e0214ede8e63e76f69c46811  paper.pdf
 2aaf2113ebc11a5396dc17408a40534419bb14b70589de30a832c146a1381ae4  rewardfail-companion.zip
 ```

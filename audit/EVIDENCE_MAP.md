@@ -1,6 +1,6 @@
 # Claim-to-evidence map (as of 2026-11-03)
 
-Page numbers are for the public `paper.pdf` (12 October 2026). The status labels:
+Page numbers are for the [historical public `paper.pdf`](https://github.com/feiiiiii5/rewardfail/blob/efc084a575cc1363a7376e2c744f66d77984f8fb/paper.pdf) (12 October 2026). The status labels:
 
 * **Recounted** — re-derived on 2026-11-03 from distributed *derived* records (not raw events).
 * **Re-executed (Linux)** — the code was run again on 2026-11-03 on Linux x86-64 / CPython 3.12.8. This is a new verification, not the historical macOS environment.

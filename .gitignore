@@ -1,2 +1,15 @@
 __pycache__/
 *.pyc
+
+# Generated local/build files and private workspace derivatives
+.DS_Store
+.pytest_cache/
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.toc
+/paper/*.synctex.gz
+/paper/*.fls
+/paper/*.fdb_latexmk
+/local/
+/cloud-research/

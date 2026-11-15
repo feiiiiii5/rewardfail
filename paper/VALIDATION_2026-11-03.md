@@ -1,4 +1,4 @@
-> Superseded by `VALIDATION_FINAL_2026-11-03.md`; this record describes the intermediate 21-page build now at `paper/superseded/main-preprint-review-2026-11-03.pdf`.
+> Superseded by `VALIDATION_FINAL_2026-11-03.md`; this record describes the intermediate 21-page build preserved in [history](https://github.com/feiiiiii5/rewardfail/blob/efc084a575cc1363a7376e2c744f66d77984f8fb/paper/superseded/main-preprint-review-2026-11-03.pdf).
 
 # Integrated manuscript validation
 
